@@ -1,0 +1,6 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Gloria+Hallelujah&display=swap');
+@import "tailwindcss";
+body{
+background: linear-gradient(to right, #141e30, #1a2942, #223a52);
+}
